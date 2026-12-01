@@ -1,19 +1,19 @@
 {
   "repo": "HASE-HGV/Roboterarm-Hase",
-  "generated_at": "2026-11-30T13:33:57+01:00",
-  "commits": 427,
+  "generated_at": "2026-12-01T11:13:12+01:00",
+  "commits": 433,
   "contributors": 7,
-  "active_days": 86,
+  "active_days": 87,
   "first_commit": "2025-11-14",
-  "last_commit": "2026-11-30",
+  "last_commit": "2026-12-01",
   "top_contributors": [
     {
       "name": "Luca Gurband",
-      "commits": 245
+      "commits": 250
     },
     {
       "name": "Patrick Streng",
-      "commits": 128
+      "commits": 129
     },
     {
       "name": "Johannes",
@@ -39,8 +39,8 @@
   "languages": [
     {
       "name": "Rust",
-      "bytes": 238865,
-      "percent": 65.7
+      "bytes": 239410,
+      "percent": 65.6
     },
     {
       "name": "HTML",
@@ -54,8 +54,8 @@
     },
     {
       "name": "YAML",
-      "bytes": 21471,
-      "percent": 5.9
+      "bytes": 21909,
+      "percent": 6.0
     },
     {
       "name": "Shell",
@@ -78,7 +78,7 @@
       "percent": 0.1
     }
   ],
-  "commits_last_year": 405,
-  "loc_now": 11340,
+  "commits_last_year": 411,
+  "loc_now": 11369,
   "tests_now": 313
 }
