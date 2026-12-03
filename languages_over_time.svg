@@ -157,18 +157,18 @@
 <rect x="524.3" y="208.4" width="30.2" height="0.8" rx="0" fill="#cb171e"><title>11.26: 824 YAML</title></rect>
 <rect x="524.3" y="208.4" width="30.2" height="0.1" rx="0" fill="#9c4221"><title>11.26: 62 TOML</title></rect>
 <text x="539.4" y="234.0" fill="#8b949e" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="9" text-anchor="middle" font-weight="400">11.26</text>
-<rect x="567.4" y="212.2" width="30.2" height="7.8" rx="0" fill="#dea584"><title>12.26: 7682 Rust</title></rect>
-<rect x="567.4" y="211.0" width="30.2" height="1.1" rx="0" fill="#3572A5"><title>12.26: 1104 Python</title></rect>
-<rect x="567.4" y="211.0" width="30.2" height="0.0" rx="0" fill="#f1e05a"><title>12.26: 0 JavaScript</title></rect>
-<rect x="567.4" y="211.0" width="30.2" height="0.0" rx="0" fill="#3178c6"><title>12.26: 0 TypeScript</title></rect>
-<rect x="567.4" y="209.6" width="30.2" height="1.4" rx="0" fill="#e34c26"><title>12.26: 1402 HTML</title></rect>
-<rect x="567.4" y="209.4" width="30.2" height="0.1" rx="0" fill="#563d7c"><title>12.26: 139 CSS</title></rect>
-<rect x="567.4" y="209.4" width="30.2" height="0.0" rx="0" fill="#e5cd45"><title>12.26: 13 OpenSCAD</title></rect>
-<rect x="567.4" y="209.4" width="30.2" height="0.0" rx="0" fill="#f34b7d"><title>12.26: 0 C++</title></rect>
-<rect x="567.4" y="209.3" width="30.2" height="0.1" rx="0" fill="#89e051"><title>12.26: 143 Shell</title></rect>
-<rect x="567.4" y="209.3" width="30.2" height="0.0" rx="0" fill="#C1F12E"><title>12.26: 0 Batch</title></rect>
-<rect x="567.4" y="208.4" width="30.2" height="0.8" rx="0" fill="#cb171e"><title>12.26: 824 YAML</title></rect>
-<rect x="567.4" y="208.4" width="30.2" height="0.1" rx="0" fill="#9c4221"><title>12.26: 62 TOML</title></rect>
+<rect x="567.4" y="211.8" width="30.2" height="8.2" rx="0" fill="#dea584"><title>12.26: 7977 Rust</title></rect>
+<rect x="567.4" y="210.7" width="30.2" height="1.1" rx="0" fill="#3572A5"><title>12.26: 1104 Python</title></rect>
+<rect x="567.4" y="210.7" width="30.2" height="0.0" rx="0" fill="#f1e05a"><title>12.26: 0 JavaScript</title></rect>
+<rect x="567.4" y="210.7" width="30.2" height="0.0" rx="0" fill="#3178c6"><title>12.26: 0 TypeScript</title></rect>
+<rect x="567.4" y="209.3" width="30.2" height="1.4" rx="0" fill="#e34c26"><title>12.26: 1402 HTML</title></rect>
+<rect x="567.4" y="209.1" width="30.2" height="0.1" rx="0" fill="#563d7c"><title>12.26: 139 CSS</title></rect>
+<rect x="567.4" y="209.1" width="30.2" height="0.0" rx="0" fill="#e5cd45"><title>12.26: 13 OpenSCAD</title></rect>
+<rect x="567.4" y="209.1" width="30.2" height="0.0" rx="0" fill="#f34b7d"><title>12.26: 0 C++</title></rect>
+<rect x="567.4" y="209.0" width="30.2" height="0.1" rx="0" fill="#89e051"><title>12.26: 143 Shell</title></rect>
+<rect x="567.4" y="209.0" width="30.2" height="0.0" rx="0" fill="#C1F12E"><title>12.26: 0 Batch</title></rect>
+<rect x="567.4" y="208.1" width="30.2" height="0.8" rx="0" fill="#cb171e"><title>12.26: 824 YAML</title></rect>
+<rect x="567.4" y="208.1" width="30.2" height="0.1" rx="0" fill="#9c4221"><title>12.26: 62 TOML</title></rect>
 <text x="582.5" y="234.0" fill="#8b949e" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="9" text-anchor="middle" font-weight="400">12.26</text>
 <text x="38.0" y="48.0" fill="#8b949e" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="9" text-anchor="end" font-weight="400">172263</text>
 <text x="38.0" y="220.0" fill="#8b949e" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="9" text-anchor="end" font-weight="400">0</text>
